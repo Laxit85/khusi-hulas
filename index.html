@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="only light" />
+  <style>:root,html,body{color-scheme:only light}</style>
+  <title>Khushi &amp; Hulas | 9–10 January 2027</title>
+  <meta name="description" content="With joy, the Lodha family invites you to celebrate the wedding of Khushi &amp; Hulas at Lariya Resort, Jodhpur on 9–10 January 2027." />
+  <meta name="theme-color" content="#f3e6d3" />
+
+  <link rel="preload" href="assets/font/PinyonScript.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/font/CrimsonPro-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/font/CrimsonPro-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/font/CrimsonPro-Italic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/bg/cover_poster.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="assets/hero/monogram_hk.png" as="image" fetchpriority="high" />
+  <link rel="stylesheet" href="style.css?v=57" />
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<div id="device-frame">
+<main class="journey">
+
+  <!-- ══════════════ PAGE 1: COVER (Same heritage theme as reference) ══════════════ -->
+  <section class="page page--cover" id="cover" aria-label="Khushi and Hulas">
+    <video class="film" data-rate="0.8" src="assets/bg/cover.mp4" poster="assets/bg/cover_poster.webp" muted playsinline loop autoplay preload="auto" aria-hidden="true"></video>
+    <div class="copy">
+      <img class="logo" src="assets/hero/monogram_hk.png" alt="H and K monogram" style="--y:11.2;--w:24;--d:0" width="650" height="705" draggable="false" />
+      <p class="ln hashtag" style="--y:38.6;--s:2.35;--c:#9c2743;--d:1">#Dilsehuikhushi</p>
+      <h1 class="ln spaced names" style="--y:43.4;--s:3.15;--c:#8c1d35;--d:2">Khushi &amp; Hulas</h1>
+      <img class="ln flourish" src="assets/ornament/flourish_gold.svg" alt="" style="--y:48.3;--w:21;--d:3" />
+      <p class="ln script" style="--y:51.6;--s:5.2;--c:#3b522d;--d:4;text-indent:.14em">Wedding Invitation</p>
+      <img class="ln flourish" src="assets/ornament/flourish_b_gold.svg" alt="" style="--y:58.1;--w:17;--d:5" />
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span class="sc-word">Scroll</span><span class="sc-line"></span></div>
+  </section>
+
+  <!-- ══════════════ PAGE 2: SCRATCH TO UNVEIL THE DATE ══════════════ -->
+  <section class="scratch-section" id="scratchSection" aria-label="Scratch to reveal the wedding date">
+    <div class="scratch-frame-border" aria-hidden="true"></div>
+    <svg class="scratch-arch-bg" viewBox="0 0 400 680" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M26 656 V210 C26 140 58 96 108 70 C150 48 182 34 200 18 C218 34 250 48 292 70 C342 96 374 140 374 210 V656 Z" fill="none" stroke="#a67b36" stroke-width="1.2" stroke-opacity="0.28" />
+      <path d="M36 646 V214 C36 148 66 106 114 82 C154 62 184 48 200 32 C216 48 246 62 286 82 C334 106 364 148 364 214 V646 Z" fill="none" stroke="#a67b36" stroke-width="0.7" stroke-opacity="0.2" />
+    </svg>
+    <canvas class="petal-canvas" id="petalCanvas" aria-hidden="true"></canvas>
+    <canvas class="sand-canvas" id="sandCanvas" aria-hidden="true"></canvas>
+
+    <div class="scratch-heading">
+      <p class="scratch-heading__eyebrow">A love story worth celebrating</p>
+      <img class="scratch-heading__flourish" src="assets/ornament/flourish_gold.svg" alt="" aria-hidden="true" draggable="false" />
+      <p class="scratch-heading__cta">Scratch to unveil the date</p>
+    </div>
+
+    <div class="scratch-card">
+      <div class="scratch-frame-wrap" id="scratchFrameWrap">
+        <div class="scratch-reveal" id="scratchReveal" aria-live="polite">
+          <p class="scratch-date-num">9–10<sup>th</sup></p>
+          <span class="scratch-date-rule" aria-hidden="true"></span>
+          <p class="scratch-date-month">January 2027</p>
+        </div>
+        <canvas class="scratch-canvas" id="scratchCanvas" aria-label="Scratch here to reveal the wedding date"></canvas>
+        <div class="scratch-glint" id="scratchGlint" aria-hidden="true"></div>
+        <div class="scratch-hint" id="scratchHint" aria-hidden="true">
+          <span class="scratch-hint__ring" aria-hidden="true"></span>
+          <span class="scratch-hint__spark" aria-hidden="true">✦</span>
+          <span class="scratch-hint__text">Gently scratch to reveal</span>
+        </div>
+        <img class="scratch-frame-img" src="assets/scratch/frame.webp" alt="" aria-hidden="true" draggable="false" />
+      </div>
+    </div>
+
+    <div class="scroll-cue scroll-cue--scratch" id="scratchCue" aria-hidden="true"><span class="sc-word">Scroll</span><span class="sc-line"></span></div>
+  </section>
+
+  <!-- ══════════════ PAGE 3: FORMAL INVITATION ══════════════ -->
+  <section class="page page--invite" id="invite" style="--bg:#fffaf7;" aria-label="Formal Wedding Invitation">
+    <div class="scene scene--invite" aria-hidden="true">
+      <img class="invite-art--full" src="assets/bg/invite_bg.webp" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas" data-theme="invite"></canvas>
+    </div>
+    <div class="copy invite-copy">
+      <img class="inv-ganesh dir-anim" src="assets/ornament/ganesh.png" alt="Lord Ganesha" style="--d:0" width="280" height="360" draggable="false" />
+
+      <div class="inv-mantras dir-anim" style="--d:0">
+        <p>|| Shree Ganeshay Namah ||</p>
+        <p>|| Shree Bar Mata Ji ||</p>
+      </div>
+
+      <img class="inv-flourish dir-anim" src="assets/ornament/flourish_gold.svg" alt="" style="--d:1" draggable="false" />
+
+      <div class="inv-hosts">
+        <p class="inv-grandparents dir-anim" style="--d:1">Late Smt. Kanchan &amp; Shri Kailash Lodha</p>
+        <p class="inv-prose dir-anim" style="--d:2">Request your gracious presence for the wedding<br>celebration of their beloved granddaughter</p>
+      </div>
+
+      <div class="inv-person inv-person--top">
+        <p class="inv-name dir-anim" style="--d:3">Khushi</p>
+        <p class="inv-parents dir-anim" style="--d:3">(D/o Sangeeta &amp; Vivek Lodha)</p>
+      </div>
+
+      <div class="inv-weds dir-anim" style="--d:4">
+        <span class="inv-weds__line" aria-hidden="true"></span>
+        <span class="inv-weds__badge">With</span>
+        <span class="inv-weds__line" aria-hidden="true"></span>
+      </div>
+
+      <div class="inv-person inv-person--courtyard">
+        <p class="inv-name dir-anim" style="--d:4">Hulas</p>
+        <p class="inv-parents inv-parents--strong dir-anim" style="--d:5">(Grand S/o Smt. Reshmi Devi &amp; Shri Juthmal Sa Bafna)</p>
+        <p class="inv-parents dir-anim" style="--d:5">(S/o Smt. Rekha Ji &amp; Shri Bherulal Sa Bafna)</p>
+      </div>
+
+      <div class="inv-details dir-anim" style="--d:6">
+        <p class="inv-embark">As they embark on a beautiful journey together on</p>
+        <div class="inv-card">
+          <p class="inv-date">Sunday, 10<sup>th</sup> January 2027</p>
+          <p class="inv-at">at</p>
+          <p class="inv-venue">Lariya Resort</p>
+          <p class="inv-addr">Chopasni Bypass Road, Jodhpur</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 1: LA DOLCE VITA — HALDI CARNIVAL (Full-Bleed Scenic Editorial Layout) ══════════════ -->
+  <section class="page page--theme page--haldi" id="haldi" style="--bg:#fbf6e8;" aria-label="La Dolce Vita — Haldi Carnival">
+    <div class="scene scene--haldi" aria-hidden="true">
+      <img class="haldi-art haldi-art--full" src="assets/bg/haldi_bg.webp" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas" data-theme="haldi"></canvas>
+    </div>
+
+    <div class="copy haldi-copy">
+      <h2 class="haldi-title dir-anim" style="--d:0"><span>La Dolce</span><span>Vita</span></h2>
+
+      <div class="haldi-divider dir-anim" style="--d:1" aria-hidden="true">
+        <span></span><i>❖</i><span></span>
+      </div>
+
+      <div class="plan-date dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sat</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">09</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">10:15 AM Onwards</p>
+        <p class="plan-date__note">(Followed by Lunch)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 2: A NIGHT OF ENDLESS BEATS — SANGEET (Supplied Velvet Stage Theme) ══════════════ -->
+  <section class="page page--theme page--dark page--sangeet" id="sangeet" style="--bg:#4b0612;" aria-label="A Night of Endless Beats — Sangeet Ceremony">
+    <div class="scene scene--sangeet" aria-hidden="true">
+      <img class="sangeet-art--full" src="assets/bg/sangeet_bg.webp?v=2" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas" data-theme="sangeet"></canvas>
+    </div>
+
+    <div class="copy sangeet-copy">
+      <p class="sangeet-badge dir-anim" style="--d:0"><span aria-hidden="true">✦</span> Sangeet Ceremony <span aria-hidden="true">✦</span></p>
+
+      <h2 class="sangeet-title dir-anim" style="--d:1">
+        <span>A Night of</span>
+        <span>Endless Beats</span>
+      </h2>
+
+      <svg class="sangeet-crest dir-anim" viewBox="0 0 80 20" aria-hidden="true" style="--d:1">
+        <path d="M4 10 H28 M52 10 H76" stroke="#f0c876" stroke-width="1.1" stroke-linecap="round" opacity="0.7" />
+        <path d="M40 2 L46 10 L40 18 L34 10 Z" fill="none" stroke="#f0c876" stroke-width="1.2" />
+        <circle cx="40" cy="10" r="2.6" fill="#c82442" />
+        <circle cx="24" cy="10" r="1.5" fill="#f0c876" />
+        <circle cx="56" cy="10" r="1.5" fill="#f0c876" />
+      </svg>
+
+      <div class="plan-date plan-date--dark dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sat</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">09</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">Baraat Swagat 6:15 PM Onwards</p>
+        <p class="plan-date__note">(Followed by Dinner)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 3: MAYRA — SUPPLIED WELCOME COURTYARD THEME ══════════════ -->
+  <section class="page page--theme page--mayra" id="mayra" style="--bg:#fffaf7;" aria-label="Mayra">
+    <div class="scene scene--mayra" aria-hidden="true">
+      <img class="mayra-art--full" src="assets/bg/mayra_bg.webp?v=2" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas" data-theme="mayra"></canvas>
+    </div>
+
+    <div class="copy mayra-copy">
+      <h2 class="mayra-title dir-anim" style="--d:0">Mayra</h2>
+
+      <p class="mayra-hindi dir-anim" lang="hi" style="--d:1">भात भरण ने आयो ,<br>बिरो महारो भात भरण ने आयो।</p>
+
+      <div class="plan-date plan-date--mayra dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sun</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">10</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">9:15 AM Onwards</p>
+        <p class="plan-date__note">(Followed by Lunch)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 4: ROYAL RECEPTION EVENING — SUPPLIED ARTWORK (IMG_3382) ══════════════ -->
+  <section class="page page--theme page--reception" id="reception" style="--bg:#fdf4f5;" aria-label="Royal Reception Evening">
+    <div class="scene scene--reception" aria-hidden="true">
+      <img class="rec-art--full" src="assets/bg/reception_bg.webp" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas" data-theme="reception"></canvas>
+    </div>
+
+    <div class="copy rec-copy">
+      <h2 class="rec-title dir-anim" style="--d:0">
+        <span class="rec-title__main">Royal Reception</span>
+        <span class="rec-title__sub">Evening</span>
+      </h2>
+
+      <p class="rec-verse dir-anim" style="--d:1">A beautiful promise of togetherness</p>
+
+      <div class="plan-date plan-date--rec dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sun</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">10</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">Baraat Swagat 6:15 PM Onwards</p>
+        <p class="plan-date__note">(Followed by Dinner)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PAGE 7: BLESSINGS & WARM REGARDS (Part 1) ══════════════ -->
+  <section class="page page--closing page--closing-p1" id="closing" style="--bg:#fffefc;" aria-label="Blessings and Warm Regards">
+    <div class="scene scene--closing" aria-hidden="true">
+      <img class="closing-art--full" src="assets/bg/closing_p1_bg.webp?v=2" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas closing-flowers-canvas" data-theme="closing"></canvas>
+    </div>
+
+    <div class="copy copy--directory copy--dir-p1">
+      <img class="dir-logo dir-anim" src="assets/hero/monogram_hk.png" alt="H and K monogram" style="--d:0" width="650" height="705" loading="lazy" draggable="false" />
+
+      <div class="dir-block dir-anim" style="--d:1">
+        <h2 class="dir-heading"><span>Warm Welcome By</span></h2>
+        <p class="dir-line">Vivek &ndash; Sangeeta Lodha</p>
+        <p class="dir-line">Vinay &ndash; Pooja Lodha</p>
+        <p class="dir-line">Naitik Lodha</p>
+      </div>
+
+      <img class="dir-flourish dir-anim" src="assets/ornament/flourish_gold.svg" alt="" style="--d:2" />
+
+      <div class="dir-block dir-anim" style="--d:2">
+        <h3 class="dir-heading"><span>Cordial Request</span></h3>
+        <p class="dir-line">Bhagwatilal &ndash; Shanti</p>
+        <p class="dir-line">Ramesh &ndash; Sunita</p>
+        <p class="dir-line">Aniket &amp; Rishi Kapooria</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:3">
+        <h3 class="dir-heading"><span>Heartiest Welcome</span></h3>
+        <p class="dir-line">Lt. Madhumal Sa &middot; Lt. Jagdish Mal Sa &middot; Lt. Naresh Sa</p>
+        <p class="dir-line">Rajkumar, Ajay, Sanjay, Manish, Sandeep, Kalpit,</p>
+        <p class="dir-line">Nitesh, Jitendra, Kunal, Divyang, Himanshu</p>
+        <p class="dir-line">&amp; Lodha Family</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PAGE 8: FAMILY DIRECTORY, MATERNALS & FIRMS (Part 2) ══════════════ -->
+  <section class="page page--closing page--closing-p2" id="closing-family" style="--bg:#fffaee;" aria-label="Maternals, Samdhi Parwar and Firms">
+    <div class="scene scene--closing" aria-hidden="true">
+      <img class="closing-art--full" src="assets/bg/closing_p2_bg.webp?v=2" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas closing-flowers-canvas" data-theme="closing"></canvas>
+    </div>
+
+    <div class="copy copy--directory copy--dir-p2">
+      <div class="dir-block dir-block--wide dir-anim" style="--d:0">
+        <h3 class="dir-heading"><span>Maternals</span></h3>
+        <p class="dir-line">Moolchand Sa &amp; Lt. Smt. Meena Ji</p>
+        <p class="dir-line">Lt. Shri Amarchand Sa &amp; Smt. Usha Ji</p>
+        <p class="dir-line">Mahaveer Sa &ndash; Sunita Ji &middot; Praveen Sa &ndash; Pankaj Ji</p>
+        <p class="dir-line">Gautam Sa &ndash; Sarika Ji &middot; Dilip Sa &ndash; Pooja Ji</p>
+        <p class="dir-line">Paras Sa &middot; Amit Sa &ndash; Sushma Ji</p>
+        <p class="dir-line">Ronit &amp; Chordiya Family</p>
+      </div>
+
+      <div class="dir-block dir-block--wide dir-anim" style="--d:1">
+        <h3 class="dir-heading"><span>Samdhi Parwar</span></h3>
+        <p class="dir-line">Shri Juthmal Sa</p>
+        <p class="dir-line">Bherulal Sa, Rajesh Sa, Mangilal Sa, Praveen Sa,</p>
+        <p class="dir-line">Pritesh Sa, Mayank Sa, Khushal Sa, Kuldeep Sa,</p>
+        <p class="dir-line">Chirayu Sa, Taksh Sa &amp; Bafna Family</p>
+      </div>
+
+      <div class="dir-block dir-block--wide dir-anim" style="--d:2">
+        <h3 class="dir-heading"><span>Humble Request</span></h3>
+        <div class="dir-grid-2">
+          <p class="dir-line">Chandra Kala &ndash; Rakharmal Sa Patwa</p>
+          <p class="dir-line">Sangeeta &ndash; Samprati Sa Singhvi</p>
+          <p class="dir-line">Rakhi &ndash; Sudhir Sa Mohnot</p>
+          <p class="dir-line">Priti &ndash; Kamlesh Sa Kothari</p>
+          <p class="dir-line">Pooja &ndash; Ankit Sa Shah</p>
+          <p class="dir-line">Raksha &ndash; Sunil Sa Kothari</p>
+          <p class="dir-line">Ankita &ndash; Arihant Sa Sancheti</p>
+          <p class="dir-line">Shraddha &ndash; Shantanu Gandhi</p>
+        </div>
+      </div>
+
+      <img class="dir-flourish dir-anim" src="assets/ornament/flourish_b_gold.svg" alt="" style="--d:3" />
+
+      <div class="dir-block dir-anim" style="--d:3">
+        <h3 class="dir-heading"><span>Special Request</span></h3>
+        <p class="dir-line">Riddhi, Siddhi, Pranjal, Suhani</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:4">
+        <h3 class="dir-heading"><span>Firms</span></h3>
+        <p class="dir-line dir-firm">Baheti Electronics &middot; Kanchan Properties</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ THE VENUE GUIDE ══════════════ -->
+  <section class="venues" id="venues" aria-labelledby="venuesTitle">
+    <div class="vn-dust" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <img class="vn-compass" src="assets/maps/compass.webp" alt="" aria-hidden="true" width="420" height="430" loading="lazy" draggable="false" />
+
+    <div class="vn-head">
+      <p class="vn-eyebrow">A little guide to</p>
+      <h2 class="vn-title" id="venuesTitle">The Venue</h2>
+    </div>
+
+    <article class="vn-card" style="--d:3">
+      <div class="vn-scene">
+        <img class="vn-art" src="assets/maps/scene_dara.webp" alt="Lariya Resort Jodhpur garden" width="720" height="450" loading="lazy" draggable="false" />
+        <span class="vn-pin" aria-hidden="true"><img src="assets/maps/pin.webp" alt="" width="240" height="408" loading="lazy" draggable="false" /><span>1</span></span>
+      </div>
+      <h3 class="vn-name">Lariya Resort</h3>
+      <p class="vn-addr">Chopasni Bypass Road, Jodhpur</p>
+      <div class="plan-date plan-date--venue">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sat &ndash; Sun</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">09 &ndash; 10</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">All Celebrations</p>
+      </div>
+      <a class="vn-btn" href="https://www.google.com/maps/search/?api=1&query=Lariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener noreferrer" aria-label="Open Lariya Resort in Google Maps">
+        <img class="vn-btn__art" src="assets/maps/plaque.webp" alt="" aria-hidden="true" width="900" height="311" loading="lazy" draggable="false" />
+        <span class="vn-btn__shine" aria-hidden="true"></span>
+        <span class="vn-btn__label">Open in Google Maps</span>
+      </a>
+    </article>
+
+    <div class="vn-drive" aria-hidden="true">
+      <div class="vn-drive__rail">
+        <img class="vn-drive__car" src="assets/maps/car.webp" alt="" width="420" height="219" loading="lazy" draggable="false" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ COUNTDOWN + FOOTER ══════════════ -->
+  <section class="countdown-section" id="countdown" aria-labelledby="countdownTitle">
+    <div class="countdown-bg" aria-hidden="true"></div>
+    <div class="countdown-particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="countdown-content">
+      <p class="countdown-eyebrow countdown-reveal" data-countdown-letters style="--countdown-delay: 130ms;">
+        Counting down to
+      </p>
+
+      <h2 class="countdown-names countdown-reveal" id="countdownTitle" style="--countdown-delay: 460ms;">Forever</h2>
+
+      <div class="countdown-divider countdown-reveal" aria-hidden="true" style="--countdown-delay: 720ms;"></div>
+
+      <div class="countdown-grid" aria-label="Wedding countdown">
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 880ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+        </div>
+
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 1010ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+        </div>
+
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 1140ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+        </div>
+
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 1270ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="wedding-footer" aria-label="Wedding footer">
+        <p class="footer-names countdown-reveal" style="--countdown-delay: 1460ms;">Khushi &amp; Hulas</p>
+        <p class="footer-date countdown-reveal" style="--countdown-delay: 1740ms;">9&ndash;10<sup>th</sup> January 2027</p>
+        <p class="footer-venue countdown-reveal" style="--countdown-delay: 1880ms;">Lariya Resort, Jodhpur</p>
+        <div class="compliments countdown-reveal" style="--countdown-delay: 2000ms;">
+          <img class="compliments-flourish" src="assets/ornament/flourish.svg" alt="" aria-hidden="true" draggable="false" />
+          <p class="compliments-name">Lodha Family</p>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<audio id="bgMusic" src="assets/song/music.mp3" loop preload="auto"></audio>
+<button class="sound-btn is-on" id="soundBtn" type="button" aria-label="Play music">
+  <svg viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="sb-groove" cx="24" cy="24" r="20.5" />
+    <circle class="sb-groove sb-groove--in" cx="24" cy="24" r="16.5" />
+    <g class="sb-bars">
+      <rect x="15.2" y="17" width="2.6" height="14" rx="1.3" />
+      <rect x="20.2" y="17" width="2.6" height="14" rx="1.3" />
+      <rect x="25.2" y="17" width="2.6" height="14" rx="1.3" />
+      <rect x="30.2" y="17" width="2.6" height="14" rx="1.3" />
+    </g>
+    <path class="sb-strike" d="M12.5 35.5L35.5 12.5" />
+  </svg>
+</button>
+</div>
+<script src="script.js?v=5" defer></script>
+</body>
+</html>
